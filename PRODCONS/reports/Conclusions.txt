@@ -1,0 +1,4 @@
+Between the three variables of Producers, Consumers, and Buffer Size the only one with a notable effect on runtime is Producers.
+While it is expected for Producers to be the bottleneck at lower amounts of Producers I am surprised at high amounts of Producers that low Consumers is not a bottleneck.
+It is likely that the Consumers are simply processing the items much faster than the Producers can create them and put them into the queue.
+Given the logic for creating an Item is quite simple this is possibly the fault of the random number generation which is run multiple times for each Producer thread.

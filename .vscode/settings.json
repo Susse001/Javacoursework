@@ -1,0 +1,6 @@
+{
+    "java.project.sourcePaths": [
+        "PRODCONS/src/main/java/cs471/project/PRODCONS",
+        "VMEMAN/src/main/java/cs471/project/VMEMAN"
+    ]
+}

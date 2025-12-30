@@ -1,0 +1,3 @@
+As Page Size and Frames increases the Page Fault percentage decreases with all page replacement algorithms.
+The Optimal replacement algorithm is by far the most effective as lower Page Sizes and Frames but that advantage shrinks at higher values.
+The Most Recently Used replacement algorithm is by far the worst algorithm in all metrics and shows much lower improvement from Page Size and Frames than the other algorithms.
